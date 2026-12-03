@@ -1,0 +1,6 @@
+{
+  "name": "Arushi AI Assistant",
+  "description": "Multilingual voice-to-voice AI assistant with natural device app control, calling, and Android action bridge support.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
